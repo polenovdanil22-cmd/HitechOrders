@@ -29,7 +29,7 @@ namespace HitechOrders
             return dt;
         }
 
-        //метод для выполнения INSERT, UPDATE, DELETE возращает кол-во затронутых строк
+        //метод для выполнения INSERT, UPDATE, DELETE возращает количество затронутых строк
         public static int ExecuteQuery(string query, SqlParameter[] parameters = null)
         {
             using (SqlConnection conn = new SqlConnection(connString))
