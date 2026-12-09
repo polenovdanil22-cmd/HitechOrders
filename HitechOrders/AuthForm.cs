@@ -47,7 +47,7 @@ namespace HitechOrders
 
             if (dt.Rows.Count > 0)
             {
-                //когда программа запомнила данные, то открываем каталог - 2 форму MainForm
+                //когда программа запомнила данные, то открываем каталог - 2 форму MainForm 
                 CurrentUser.Login = login;
                 CurrentUser.Role = dt.Rows[0]["RoleName"].ToString();
                 CurrentUser.FIO = $"{dt.Rows[0]["LastName"]} {dt.Rows[0]["FirstName"]} {dt.Rows[0]["MiddleName"]}".Trim();
