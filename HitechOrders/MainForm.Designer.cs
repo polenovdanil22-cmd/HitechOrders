@@ -37,6 +37,7 @@
             this.btnOrders = new System.Windows.Forms.Button();
             this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
+            this.btnAddToCart = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dgvProducts)).BeginInit();
             this.SuspendLayout();
             // 
@@ -83,21 +84,23 @@
             // 
             // btnCart
             // 
-            this.btnCart.Location = new System.Drawing.Point(13, 394);
+            this.btnCart.Location = new System.Drawing.Point(218, 394);
             this.btnCart.Name = "btnCart";
-            this.btnCart.Size = new System.Drawing.Size(75, 23);
+            this.btnCart.Size = new System.Drawing.Size(75, 35);
             this.btnCart.TabIndex = 5;
             this.btnCart.Text = "Корзина";
             this.btnCart.UseVisualStyleBackColor = true;
+            this.btnCart.Click += new System.EventHandler(this.btnCart_Click);
             // 
             // btnOrders
             // 
             this.btnOrders.Location = new System.Drawing.Point(410, 394);
             this.btnOrders.Name = "btnOrders";
-            this.btnOrders.Size = new System.Drawing.Size(75, 23);
+            this.btnOrders.Size = new System.Drawing.Size(75, 35);
             this.btnOrders.TabIndex = 6;
             this.btnOrders.Text = "Заказы";
             this.btnOrders.UseVisualStyleBackColor = true;
+            this.btnOrders.Click += new System.EventHandler(this.btnOrders_Click);
             // 
             // label1
             // 
@@ -117,11 +120,22 @@
             this.label2.TabIndex = 8;
             this.label2.Text = "Категория:";
             // 
+            // btnAddToCart
+            // 
+            this.btnAddToCart.Location = new System.Drawing.Point(12, 394);
+            this.btnAddToCart.Name = "btnAddToCart";
+            this.btnAddToCart.Size = new System.Drawing.Size(75, 35);
+            this.btnAddToCart.TabIndex = 9;
+            this.btnAddToCart.Text = "Добавить в корзину";
+            this.btnAddToCart.UseVisualStyleBackColor = true;
+            this.btnAddToCart.Click += new System.EventHandler(this.btnAddToCart_Click);
+            // 
             // MainForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(522, 441);
+            this.Controls.Add(this.btnAddToCart);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.btnOrders);
@@ -151,5 +165,6 @@
         private System.Windows.Forms.Button btnOrders;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Button btnAddToCart;
     }
 }

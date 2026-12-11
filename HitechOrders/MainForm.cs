@@ -108,7 +108,39 @@ namespace HitechOrders
             dgvProducts.DataSource = dt;
         }
 
+        private void btnOrders_Click(object sender, EventArgs e)
+        {
 
+        }
 
+        private void btnCart_Click(object sender, EventArgs e)
+        {
+            CartForm cart = new CartForm();
+            cart.Show();
+        }
+
+        private void btnAddToCart_Click(object sender, EventArgs e)
+        {
+            if (dgvProducts.CurrentRow == null)
+            {
+                MessageBox.Show("Выберите товар!");
+                return;
+            }
+
+            int productId = (int)dgvProducts.CurrentRow.Cells["ProductID"].Value;
+            string name = dgvProducts.CurrentRow.Cells["ProductName"].Value.ToString();
+            decimal price = (decimal)dgvProducts.CurrentRow.Cells["Price"].Value;
+
+            var existingItem = CartForm.Cart.Find(x => x.ProductId == productId);
+            if (existingItem != null)
+            {
+                existingItem.Quantity++;
+            }
+            else
+            {
+                CartForm.Cart.Add(new CartItem { ProductId = productId, ProductName = name, Price = price, Quantity = 1 });
+            }
+            MessageBox.Show("Товар добавлен в корзину!");
+        }
     }
 }
