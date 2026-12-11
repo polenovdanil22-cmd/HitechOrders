@@ -174,6 +174,13 @@ namespace HitechOrders
             Cart.Clear();
             UpdateCartDisplay();
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            AddClientForm form = new AddClientForm();
+            form.ShowDialog();
+            LoadClients(); 
+        }
     }
 
     public class CartItem
